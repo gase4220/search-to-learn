@@ -1,0 +1,38 @@
+{
+  "name": "cloudflare-fullstack-template",
+  "private": true,
+  "description": "A minimal Cloudflare Workers + Next.js fullstack template with D1 and R2",
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "build": "turbo build",
+    "dev": "turbo dev",
+    "lint": "turbo lint",
+    "format": "prettier --write \"**/*.{ts,tsx,md}\"",
+    "format:check": "prettier --check \"**/*.{ts,tsx,md}\"",
+    "typecheck": "turbo typecheck",
+    "deploy": "turbo deploy"
+  },
+  "devDependencies": {
+    "@turbo/gen": "^1.12.4",
+    "prettier": "^3.0.0",
+    "turbo": "^1.12.4",
+    "typescript": "^5.0.0"
+  },
+  "keywords": [
+    "cloudflare",
+    "workers",
+    "nextjs",
+    "d1",
+    "r2",
+    "hono",
+    "turborepo",
+    "template"
+  ],
+  "engines": {
+    "node": ">=18.0.0",
+    "bun": ">=1.0.0"
+  },
+  "packageManager": "bun@1.1.0"
+}

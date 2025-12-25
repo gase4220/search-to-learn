@@ -1,0 +1,31 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "cloudflare-fullstack-backend",
+  "main": "src/index.ts",
+  "account_id": "", // change to your account id
+  "compatibility_date": "2025-09-27", // change to your compatibility date
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "observability": {
+    "enabled": true,
+  },
+  // 🧙 add variables here(⚠️ do not add secret variables)
+  // "vars": {
+  //   "ENVIRONMENT": "development",
+  // },
+  // 🧙 add other resources here
+  // 🧙 CLI commands: bunx wrangler d1 create my-database, bunx wrangler r2 bucket create my-bucket
+  // "r2_buckets": [
+  //   {
+  //     "binding": "BUCKET", // change to your binding name
+  //     "bucket_name": "my-bucket" // change to your bucket name
+  //   }
+  // ],
+  // "d1_databases": [
+  //   {
+  //     "binding": "DB", // change to your binding name
+  //     "database_name": "my-database",
+  //     "database_id": "your-database-id-here",
+  //     "migrations_dir": "drizzle" // 🚨 add this line after bunx create wrangler d1 create my-database
+  //   }
+  // ]
+}
